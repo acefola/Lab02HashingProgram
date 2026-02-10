@@ -1,0 +1,14 @@
+[
+  {
+    "filepath": "C:\\ITIS3200\\Lab02HashingProgram\\test_files\\RandomStoryP1.txt",
+    "hash": "928fcd72fa048f1653505b895713eb3ddc8cc727902c0a09798a6b392342131c"
+  },
+  {
+    "filepath": "C:\\ITIS3200\\Lab02HashingProgram\\test_files\\RandomStoryP2.txt",
+    "hash": "e8ad2e4cf07c46091433368407b2630e1f140c7978622b13b6c22ef24bb77a0d"
+  },
+  {
+    "filepath": "C:\\ITIS3200\\Lab02HashingProgram\\test_files\\RandomStoryP3.txt",
+    "hash": "ebcdf9094fcfed2b3f4d4719ab216c56ed0cad2da77f9274f1b20d8b0634fb8a"
+  }
+]
